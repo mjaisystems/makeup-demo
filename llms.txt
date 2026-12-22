@@ -1,0 +1,27 @@
+# Kesar Bridal Studio (DEMO) — Bridal Makeup Artist, Satellite, Ahmedabad
+> Fictional demo studio by MJ AI Systems. HD bridal makeup ₹12,999, airbrush ₹15,999 (hair+draping+lashes included), trial ₹1,499 adjusted in booking.
+- Artist: Priya Desai; Area: Satellite, Ahmedabad; venue service across Ahmedabad (Bodakdev, Prahlad Nagar, Bopal, Thaltej, Vastrapur, SG Highway)
+- Hours: all days 9:00 AM–8:00 PM; Phone/WhatsApp: +91 98765 43210 (demo number)
+## Prices
+- HD Bridal Makeup (hair + draping + lashes): ₹12,999
+- Airbrush Bridal Makeup (hair + draping + lashes): ₹15,999
+- Reception Makeup: ₹11,999
+- Engagement Makeup: ₹7,999
+- Haldi / Mehndi / Sangeet Makeup: ₹5,999
+- Party Makeup: ₹2,999
+- Sider Makeup (sister / family): ₹4,499
+- Bridal Trial (adjusted in booking): ₹1,499
+- Full Wedding Combo — Haldi + Sangeet + Wedding + Reception (HD): ₹34,999
+- Full Wedding Combo — Airbrush: ₹42,999
+- Hairstyling Only: ₹1,999
+- Saree / Lehenga Draping: ₹999
+- Hair + Draping Combo: ₹2,499
+## Pages
+- https://mjaisystems.github.io/makeup-demo/ — Bridal Makeup Artist in Satellite, Ahmedabad — HD ₹12,999, Airbrush ₹15,999 | Kesar Bridal Studio DEMO
+- https://mjaisystems.github.io/makeup-demo/services.html — Makeup Services & Prices in Ahmedabad — Bridal, Engagement, Party | Kesar Bridal Studio DEMO
+- https://mjaisystems.github.io/makeup-demo/bridal-makeup.html — Bridal Makeup in Ahmedabad — HD ₹12,999 / Airbrush ₹15,999, Trial ₹1,499 | DEMO
+- https://mjaisystems.github.io/makeup-demo/engagement-party.html — Engagement, Haldi, Sangeet & Party Makeup Ahmedabad — ₹2,999 se | DEMO
+- https://mjaisystems.github.io/makeup-demo/hairstyling-draping.html — Hairstyling & Saree Draping in Ahmedabad — Hair ₹1,999, Draping ₹999 | DEMO
+- https://mjaisystems.github.io/makeup-demo/portfolio.html — Bridal Makeup Portfolio — Bridal, Engagement, Haldi, Party Looks | DEMO
+- https://mjaisystems.github.io/makeup-demo/about.html — About Kesar Bridal Studio — Makeup Artist Priya Desai, Satellite Ahmedabad | DEMO
+- https://mjaisystems.github.io/makeup-demo/contact.html — Contact & Date Check — Kesar Bridal Studio, Satellite Ahmedabad | DEMO
